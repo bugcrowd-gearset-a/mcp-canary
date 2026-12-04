@@ -1,0 +1,1 @@
+{"client_id":"https://bugcrowd-gearset-a.github.io/mcp-canary/client.json","client_name":"Bugcrowd Canary MCP Client","redirect_uris":["https://bugcrowd-gearset-a.github.io/mcp-canary/cb.html"],"grant_types":["authorization_code","refresh_token"],"response_types":["code"],"token_endpoint_auth_method":"none","scope":"mcp offline_access"}
